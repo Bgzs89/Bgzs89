@@ -19,13 +19,13 @@
 ```python
 class RamadanBagaskara:
     def __init__(self):
-        self.role = "Student Developer"
-        self.languages = ["Python", "JavaScript", "Lua"]
-        self.learning = ["Web Development", "Clean Code", "Problem Solving"]
-        self.motto = "Build. Break. Learn. Repeat."
+        self.role = "Informatics Engineering"
+        self.languages = ["Java", "Lua"]
+        self.learning = ["Cybersecurity", "Problem Solving"]
+        self.motto = "Fuck this"
 
     def say_hi(self):
-        print("Thanks for dropping by! Let's build something cool together.")
+        print("Thank you for coming to my github :)")
 ```
 
 - 🔭 Currently working on: **No Project Right Now**
