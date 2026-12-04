@@ -28,9 +28,9 @@ class RamadanBagaskara:
         print("Thanks for dropping by! Let's build something cool together.")
 ```
 
-- 🔭 Currently working on: **zephyr-web** & **Albion Online tools**
-- 🌱 Learning: **Web Development, JavaScript, Python**
-- 💬 Ask me about: **Python, Lua scripting, or anything dev**
+- 🔭 Currently working on: **No Project Right Now**
+- 🌱 Learning: **Java, Lua, Linux, Kali Linux, Cybersecurity**
+- 💬 Ask me about: **Lua Scripting**
 - 📫 How to reach me: Drop an issue on any repo!
 
 ---
@@ -39,29 +39,16 @@ class RamadanBagaskara:
 
 <div align="center">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![Java](https://img.shields.io/badge/Java-000000?logo=OpenJDK)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=flat&logo=kali-linux&logoColor=white)
 
 </div>
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=Bgzs89&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="GitHub Stats" />
-
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bgzs89&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top Languages" />
-
-</div>
-
----
 
 ## 🔥 GitHub Streak
 
@@ -73,41 +60,6 @@ class RamadanBagaskara:
 
 ---
 
-## 🏆 GitHub Trophies
-
-<div align="center">
-
-<img src="https://github-profile-trophy.vercel.app/?username=Bgzs89&theme=tokyonight&no-frame=true&no-bg=true&margin-w=4&column=7" alt="Trophies" />
-
-</div>
-
----
-
-## 📌 Featured Projects
-
-<div align="center">
-
-<a href="https://github.com/Bgzs89/zephyr-web">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bgzs89&repo=zephyr-web&theme=tokyonight&hide_border=true" alt="zephyr-web" />
-</a>
-
-<a href="https://github.com/Bgzs89/simple-qr-code-using-python">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Bgzs89&repo=simple-qr-code-using-python&theme=tokyonight&hide_border=true" alt="simple-qr-code-using-python" />
-</a>
-
-</div>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/Bgzs89/Bgzs89/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
-
-</div>
-
----
 
 <div align="center">
 
