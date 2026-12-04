@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Typing Animation -->
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=800&color=00F7FF&center=true&vCenter=true&width=650&lines=Hi+there+%F0%9F%91%8B+I'm+Ramadan+Bagaskara;Student+Developer+%F0%9F%92%BB;Web+Dev+%7C+Java Lua+%7C+Kali Linux+%F0%9F%90%8D;Building+projects+%26+growing+every+day+%F0%9F%9A%80" alt="Typing SVG" />
+<img src="https://typingsvg.vercel.app/api/svg?cursorStyle=underline&lines=%5B%7B%22text%22%3A%22Ramadan+Bagaskara%22%2C%22color%22%3A%22%23400080%22%2C%22typingSpeed%22%3A0.1%2C%22deleteSpeed%22%3A0.1%7D%2C%7B%22text%22%3A%22Java%2C+Lua%22%2C%22color%22%3A%22%23400080%22%2C%22typingSpeed%22%3A0.2%2C%22deleteSpeed%22%3A0.2%7D%2C%7B%22text%22%3A%22Kali+Linux%22%2C%22color%22%3A%22%23400080%22%2C%22typingSpeed%22%3A0.125%2C%22deleteSpeed%22%3A0.125%7D%5D" alt="Typing SVG" />
 
 <!-- Social Badges -->
 <p>
